@@ -1,0 +1,103 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F4F4F4;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.cabecera-imagen {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.cabecera-imagen img {
+    width: 100px;
+    height: 100px;
+    margin-right: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 0 2rem 2rem 2rem;
+    flex: 1;
+}
+
+.contenedor-principal h1 {
+    text-align: center;
+}
+
+.contenedor-tarjetas-productos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.tarjeta {
+    border: 2px solid #CCC;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    background-color: #F9F9F9;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta img {
+    max-width: 75%;
+    border-radius: 10px;
+}
+
+.tarjeta h2 {
+    color: #333;
+}
+
+.descripcionproducto {
+    color: #777;
+}
+
+.precio {
+    font-size: 1.25rem;
+    color: #E74C3C;
+}
+
+footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 10px 0;
+}

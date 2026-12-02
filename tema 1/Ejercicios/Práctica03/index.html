@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <form>
+            <fieldset>
+                <legend>
+
+                </legend>
+                <div class="elemento-formulario">
+                    <label for="Pname">Profesor*: </label> 
+                    <input type="text" placeholder="Escribe tu nombre aquí.">
+                </div>
+                <div class="elemento-formulario">
+                    <label for="Cname">Correo electrónico *: </label> 
+                    <input type="text" placeholder="Escribe tu correo aquí.">
+                </div>
+                <div class="elemento-formulario">
+                    <label for="Dname">Departamento *: </label> 
+                    <select name="Dname" id="Dname" required>
+                        <option value="informatica">Informática</option>
+                        <option value="montaje">Montaje</option>
+                        <option value="sistemas operativos">Sistemas operativos</option>
+                        <option value="seguridad">Seguridad</option>
+                        <option value="IPE">IPE</option>
+                    </select>
+                </div>
+                <div class="elemento-formulario">
+                    <label for="Aname">Aula *: </label> 
+                    <input type="text" placeholder="Indica aquí el aula de la incidencia.">
+                </div>
+                <div class="elemento-formulario">
+                    <label for="Date">Día de la incidencia *: </label> 
+                    <input type="week">
+                </div>
+                <div class="elemento-formulario">
+                    <label for="Time">Hora de la incidencia *: </label> 
+                    <input type="time">
+                </div>
+                <div class="elemento-formulario">
+                    <label for="Descripcion">Descripcion de la incidencia *: </label> 
+                    <textarea name="Descripcion" id="Descripcion" rows="2" cols="25"></textarea>
+                </div>
+                <div class="elemento-formulario">
+                    <label for="">Imagen de la incidencia (opcional): </label> <br> 
+                    <input type="file">
+                </div>
+                <br>
+                <button>Enviar incidencia  </button>
+                <button>Borrar formulario</button>
+                </div>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
